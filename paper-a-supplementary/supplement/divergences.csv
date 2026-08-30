@@ -1,0 +1,24 @@
+# Machine-readable version of Table tab:divergences (paper Appendix B).
+# Extracted faithfully from the manuscript; not independently re-derived.
+# Columns: ID, Bench (bullet=recall benchmark / dash=not), Locus, Step, Obs (O1/O2/corpus), Point of divergence (A vs B), Default, Verif.
+DV-1, bullet, D0, DINGSHI, O2, "Year pillar turns at lichun (立春) vs. first lunar month", lichun, unverified-mainstream
+DV-2, bullet, D1, DINGJU, O2, "Under chaoshen (超神) jieqi, 'head' means upper-yuan head only vs. any jia-ji (甲己) head", upper-yuan, verified≥3
+DV-3, bullet, D1, DINGJU, O2, "Chaibu folds surplus into current term vs. zhi-run borrows next term", per-dingju, verified≥3
+DV-4, bullet, D2a, DIPAN, O2, "Centre stem kept on earth plate vs. appended to palace 2 at earth-plate stage", kept, verified≥3
+DV-5, bullet, D2b, TIANPAN, O1, "Centre stem fixed as 壬 vs. computed from the bureau", computed, verified≥3
+DV-6, bullet, D2a, TIANPAN, O2, "Zhi-shi (值使) gate hard-coded as 死門 vs. dependent on residence scheme", residence-dependent, verified≥3
+DV-7, dash, NA, NA, corpus, "How many manuals support constant residence in palace 2 (six incl. Song court compilations vs. fewer)", six, verified≥3
+DV-8, bullet, D2a, TIANPAN, O2, "Flying-plate 'no residence' vs. 奇門法竅 opposing only fixed residence", flexible, verified≥3
+DV-9, bullet, D1, DINGJU, O2, "Zhi-run monitoring and execution intervals distinguished vs. conflated", distinguished, verified≥3
+DV-10, bullet, D5, KONGWANG, O1, "True/false void qualification applied vs. plain void", comprehensive, unverified-mainstream
+DV-11, dash, NA, NA, corpus, "One stem per palace vs. duplicated centre stem in a published pseudocode", one, verified≥3
+DV-12, dash, NA, NA, corpus, "Transcription errors in yin-dun rhyme text (乙/丁 confusion; 小滿/雨水)", corrected, verified≥3
+DV-13, dash, D3, TIANPAN, O1, "Wonders fly Luoshu while stars rotate as block vs. both rotate together", fly, verified≥3
+DV-14, dash, D3, RENPAN, O1, "Two-stage gate layout vs. uniform clockwise", two-stage, verified≥3
+DV-15, dash, D4, SHENPAN, O1, "Court 勾陳/朱雀 set vs. 白虎/玄武 set vs. ninefold with 太常", court, verified≥3 / single
+DV-16, dash, D1, DINGJU, O2, "Chaoshen (超神) threshold: nine days vs. 7 / 10 / 9–11", nine days, verified≥3
+DV-17, dash, D5, KONGWANG, O2, "Void read from hour pillar (six sources, incl. four Qing manuals) vs. day pillar (Mao-shan)", hour, verified≥3
+MV-1, dash, M3, TIYONG, O1, "Body/usage party counted as five trigrams vs. four vs. six", five, single-source
+MV-2, dash, M2, BENGUA, O1, "Zero remainder maps to top line vs. left unspecified by source", top line, unverified-mainstream
+MV-3, dash, M4, YINGQI, O1, "One branch per cardinal trigram vs. two", one, verified≥3
+MV-4, dash, M4, GUAXIANG, O1, "Earth prospers in all four seasons vs. in sixth month only", four-season, unverified-mainstream

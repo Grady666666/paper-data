@@ -1,0 +1,14 @@
+# Supplementary data for "The Algorithmic History of Chart Establishment (dingju) in Qimen Dunjia" (EASTM submission)
+# Machine-readable register of the nine major contradiction clusters recorded by the collation
+# (article, section "Methodological reflection").
+# Columns: id, scope, cluster, positions (positions attested in the received texts), witnesses, verif.
+id,scope,cluster,positions,witnesses,verif
+CL-1,chart establishment,Annual-pillar boundary,"turns at lichun (stated as a rule) / 'not in the classics; current practice' (Ziping)","no Qimen witness; S14; S17 vs S09; S28",unverified-mainstream
+CL-2,chart establishment,Definition of the fu-head in chaoshen,"any jia/ji head / first-epoch heads only (甲子己卯甲午己酉)","S18; S24 vs S16; S28; cf. S36; S31",verified≥3
+CL-3,chart establishment,Ownership of the outrunning period,"carry-over / anticipation of next term / folded into present term as extra first epoch","S18; S24; S28; S31; S36; S25",verified≥3
+CL-4,chart establishment,Intercalation threshold (outrunning days),"nine days (3 witnesses) / ten days (2) / seven days (1, self-contradicted) / eleven days (1)","S18; S16 (Chi Ji comm.); S20 造命宗鏡集 / S16; S28 / S24 / S18",verified≥3 (nine-day position only)
+CL-5,chart establishment,Monitoring interval vs execution point,"conflated / distinguished","S18; S24; S28",verified≥3
+CL-6,adjacent steps,Lodging of the tianqin star (central palace),"constant lodging in kun-2 (mainstream) / divided lodging kun-2-gen-8 (discordant) / four-seasons lodging / no lodging (flying plate)","constant: S09; S18; S19 jj.177-178; S24; S25; S28; S40 (+S25 集成 = 7); divided: S36; S24; S31 j.6; four-seasons: S31 j.2; no-lodging: S36; S32",mainstream verified≥3; variants partial/single
+CL-7,adjacent steps,Naming of the eight spirits,"Gouchen-Zhuque fixed / Baihu-Xuanwu fixed / 'consider both' / yin-yang switching","Gouchen-Zhuque: S28 (in set); S19; S27 outside set; Baihu-Xuanwu: S18; both: S24; switching: S36",no school reaches 3 within the strict set
+CL-8,adjacent steps,Number of the spirits (8 vs 9 with Taisheng 太常),"eight spirits (mainstream) / nine spirits with Taisheng (flying order, name-switching)","eight: 8 works incl. S09; S40; nine: S36 only, rejected by S31 j.2",mainstream verified≥3; nine-spirit single-source
+CL-9,adjacent steps,Five-element attribution of the value-symbol zhifu 值符,"belongs to fire / no element assigned (canonical) / earth (modern inference) / wood (unattested)","fire: S36; S31 j.3; none: S09; S18; S19; S24; earth: modern; wood: S18 (unattested transmission)",partially verified (2 witnesses)
