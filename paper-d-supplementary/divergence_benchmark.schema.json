@@ -1,0 +1,203 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "divergence_benchmark",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "count",
+    "records"
+  ],
+  "properties": {
+    "corpus_quality_notes": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "tradition", "point", "default", "verif", "evidence"],
+        "properties": {
+          "id": { "type": "string", "pattern": "^CQ-\\d+$" },
+          "tradition": { "type": "string", "enum": ["qimen", "meihua"] },
+          "point": { "type": "string" },
+          "default": { "type": "string" },
+          "verif": { "type": "string", "enum": ["verified≥3", "corroborated", "unverified-mainstream", "single-source", "verified≥3 / single"] },
+          "n_sources_default": { "type": "integer" },
+          "n_sources_variant": { "type": "integer" },
+          "evidence": {
+            "type": "object",
+            "required": ["default", "variant"],
+            "properties": {
+              "default": {
+                "type": "object",
+                "required": ["sources"],
+                "properties": {
+                  "sources": { "type": "array", "items": { "type": "string", "pattern": "^S\\d{2}$" } },
+                  "loci": { "type": "array", "items": { "type": "string" } }
+                }
+              },
+              "variant": {
+                "type": "object",
+                "required": ["sources"],
+                "properties": {
+                  "sources": { "type": "array", "items": { "type": "string", "pattern": "^S\\d{2}$" } },
+                  "loci": { "type": "array", "items": { "type": "string" } }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "schema_version": {
+      "type": "string"
+    },
+    "count": {
+      "type": "integer"
+    },
+    "records": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "tradition",
+          "obs",
+          "verif",
+          "evidence"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^(DV|MV)-\\d+$"
+          },
+          "tradition": {
+            "type": "string",
+            "enum": [
+              "qimen",
+              "meihua"
+            ]
+          },
+          "bench": {
+            "type": "boolean"
+          },
+          "locus": {
+            "type": "string",
+            "enum": [
+              "D0",
+              "D1",
+              "D2a",
+              "D2b",
+              "D3",
+              "D4",
+              "D5",
+              "M2",
+              "M3",
+              "M4"
+            ]
+          },
+          "step": {
+            "type": "string",
+            "enum": [
+              "BENGUA",
+              "DINGJU",
+              "DINGSHI",
+              "DIPAN",
+              "GUAXIANG",
+              "KONGWANG",
+              "RENPAN",
+              "SHENPAN",
+              "TIANPAN",
+              "TIYONG",
+              "YINGQI"
+            ]
+          },
+          "obs": {
+            "type": "string",
+            "enum": [
+              "O1",
+              "O2"
+            ]
+          },
+          "point": {
+            "type": "string"
+          },
+          "default": {
+            "type": "string"
+          },
+          "verif": {
+            "type": "string",
+            "enum": [
+              "verified≥3",
+              "corroborated",
+              "unverified-mainstream",
+              "single-source",
+              "verified≥3 / single"
+            ]
+          },
+          "n_sources_default": {
+            "type": "integer"
+          },
+          "n_sources_variant": {
+            "type": "integer"
+          },
+          "evidence": {
+            "type": "object",
+            "required": [
+              "default",
+              "variant"
+            ],
+            "properties": {
+              "default": {
+                "type": "object",
+                "required": [
+                  "sources"
+                ],
+                "properties": {
+                  "sources": {
+                    "type": "array",
+                    "items": {
+                      "type": "string",
+                      "pattern": "^S\\d{2}$"
+                    }
+                  },
+                  "loci": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  }
+                }
+              },
+              "variant": {
+                "type": "object",
+                "required": [
+                  "sources"
+                ],
+                "properties": {
+                  "sources": {
+                    "type": "array",
+                    "items": {
+                      "type": "string",
+                      "pattern": "^S\\d{2}$"
+                    }
+                  },
+                  "loci": {
+                    "type": "array",
+                    "items": {
+                      "type": "string"
+                    }
+                  }
+                }
+              }
+            }
+          },
+          "type": {
+            "type": "string",
+            "enum": [
+              "inter-school",
+              "intra-edition"
+            ]
+          }
+        }
+      }
+    }
+  }
+}

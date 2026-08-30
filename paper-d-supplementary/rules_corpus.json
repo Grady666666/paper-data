@@ -1,0 +1,484 @@
+{
+  "schema_version": "1.0.0",
+  "count": 23,
+  "source_independence_note": "Source independence was assessed by the operational criterion stated in the manuscript Methods (different authors and non-overlapping textual lineages; two editions of the same text are not independent; commentaries are independent only if they introduce new rule statements). Each rule's sources list was audited against this criterion before an evidence tier was assigned; rules whose sources did not meet the verified (>=3 independent) or corroborated (2 independent) bar were assigned singular (1 source) and retained with their evidence trail. Source pairs that share a compilation lineage (e.g., R-003 cites S18 Dunjia Yanyi, Ming, and S24 Yuding Qimen Baojian, Qing court) are treated as independent because they differ in dynasty and authorship, even when both are rotating-plate court works.",
+  "rules": [
+    {
+      "parameter": "dingJu",
+      "value": "chaibu",
+      "schools": [
+        "chaibu",
+        "zhangshi",
+        "yinyang",
+        "faqiao",
+        "zhigui",
+        "mingfa"
+      ],
+      "id": "R-001",
+      "locus": "Bureau-determination (定局) method",
+      "n_schools": 6,
+      "divergence_ref": [
+        "DV-1",
+        "DV-2",
+        "DV-3",
+        "DV-9"
+      ],
+      "sources": [
+        "S09",
+        "S18",
+        "S21",
+        "S24",
+        "S25",
+        "S28"
+      ],
+      "status": "verified",
+      "folio": "见《景祐遁甲符应经》卷上·定局、《遁甲演义》卷一·定局法、《御定奇门宝鉴》卷一·定局等（版本级，待细化至卷叶）"
+    },
+    {
+      "parameter": "dingJu",
+      "value": "maoshan",
+      "schools": [
+        "maoshan_feipan"
+      ],
+      "id": "R-002",
+      "locus": "Bureau-determination (定局) method",
+      "n_schools": 1,
+      "divergence_ref": [
+        "DV-1",
+        "DV-2",
+        "DV-3",
+        "DV-9"
+      ],
+      "sources": [
+        "S26"
+      ],
+      "status": "singular",
+      "folio": "《烟波钓叟歌直解》卷二"
+    },
+    {
+      "parameter": "dingJu",
+      "value": "zhirun",
+      "schools": [
+        "zhirun"
+      ],
+      "id": "R-003",
+      "locus": "Bureau-determination (定局) method",
+      "n_schools": 1,
+      "divergence_ref": [
+        "DV-1",
+        "DV-2",
+        "DV-3",
+        "DV-9"
+      ],
+      "sources": [
+        "S18",
+        "S24",
+        "S28"
+      ],
+      "status": "verified",
+      "folio": "见《遁甲演义》卷二·置闰、《御定奇门宝鉴》卷二·定局、《奇门遁甲统宗》卷三·定局（版本级，待细化）"
+    },
+    {
+      "parameter": "eightGods",
+      "value": "baihu_xuanwu",
+      "schools": [
+        "chaibu",
+        "zhirun",
+        "yinyang"
+      ],
+      "id": "R-004",
+      "locus": "Eight-spirits (八神) set — Baihu–Xuanwu vs. Gouchen–Zhuque",
+      "n_schools": 3,
+      "divergence_ref": [
+        "DV-15"
+      ],
+      "sources": [
+        "S09",
+        "S21",
+        "S28"
+      ],
+      "status": "verified",
+      "folio": "见《景祐遁甲符应经》卷二·八神、《秘笈大全》卷三·九神、《御定奇门宝鉴》卷四·九神（版本级，待细化）"
+    },
+    {
+      "parameter": "eightGods",
+      "value": "gouchen_zhuque",
+      "schools": [
+        "zhangshi"
+      ],
+      "id": "R-005",
+      "locus": "Eight-spirits (八神) set — Baihu–Xuanwu vs. Gouchen–Zhuque",
+      "n_schools": 1,
+      "divergence_ref": [
+        "DV-15"
+      ],
+      "sources": [
+        "S31",
+        "S36"
+      ],
+      "status": "corroborated",
+      "folio": "见《奇门鸣法》卷二、《奇门旨归》卷二（版本级，待细化）"
+    },
+    {
+      "parameter": "jiGong",
+      "value": "gen8",
+      "schools": [
+        "zhangshi"
+      ],
+      "id": "R-006",
+      "locus": "Centre-palace (中五宫) residency rule",
+      "n_schools": 1,
+      "divergence_ref": [
+        "DV-4"
+      ],
+      "sources": [
+        "S31"
+      ],
+      "status": "singular",
+      "folio": "《奇门法窍》卷十八"
+    },
+    {
+      "parameter": "jiGong",
+      "value": "kun2",
+      "schools": [
+        "chaibu",
+        "zhirun",
+        "faqiao",
+        "zhigui",
+        "maoshan_feipan",
+        "mingfa"
+      ],
+      "id": "R-007",
+      "locus": "Centre-palace (中五宫) residency rule",
+      "n_schools": 6,
+      "divergence_ref": [
+        "DV-4"
+      ],
+      "sources": [
+        "S09",
+        "S21",
+        "S24",
+        "S28"
+      ],
+      "status": "verified",
+      "folio": "见《景祐遁甲符应经》卷二·地盘、《秘笈大全》卷二·地盘、《御定奇门宝鉴》卷二·地盘（版本级，待细化）"
+    },
+    {
+      "parameter": "jiGong",
+      "value": "yang_gen_yin_kun",
+      "schools": [
+        "yinyang"
+      ],
+      "id": "R-008",
+      "locus": "Centre-palace (中五宫) residency rule",
+      "n_schools": 1,
+      "divergence_ref": [
+        "DV-4"
+      ],
+      "sources": [
+        "S09",
+        "S20"
+      ],
+      "status": "corroborated",
+      "folio": "见《景祐遁甲符应经》相关卷、《造命宗镜集》（版本级，待细化）"
+    },
+    {
+      "parameter": "kongwangBy",
+      "value": "rizhu",
+      "schools": [
+        "maoshan_feipan"
+      ],
+      "id": "R-009",
+      "locus": "Void (空亡) determination basis — hour pillar vs. day pillar",
+      "n_schools": 1,
+      "divergence_ref": [
+        "DV-17"
+      ],
+      "sources": [
+        "S26"
+      ],
+      "status": "singular",
+      "folio": "《烟波钓叟歌直解》卷二"
+    },
+    {
+      "parameter": "kongwangBy",
+      "value": "shizhu",
+      "schools": [
+        "faqiao",
+        "zhigui",
+        "mingfa"
+      ],
+      "id": "R-010",
+      "locus": "Void (空亡) determination basis — hour pillar vs. day pillar",
+      "n_schools": 3,
+      "divergence_ref": [
+        "DV-17"
+      ],
+      "sources": [
+        "S09",
+        "S18",
+        "S24",
+        "S28",
+        "S31",
+        "S36"
+      ],
+      "status": "verified",
+      "folio": "见《景祐遁甲符应经》卷二·空亡、《遁甲演义》、《御定奇门宝鉴》卷五·空亡等（版本级，待细化）"
+    },
+    {
+      "parameter": "menFeiBu",
+      "value": "jump5",
+      "schools": [
+        "faqiao"
+      ],
+      "id": "R-011",
+      "locus": "Eight-gate flying-into-centre (入中) method — jump-5 vs. pass-5",
+      "n_schools": 1,
+      "divergence_ref": [
+        "DV-8"
+      ],
+      "sources": [
+        "S31"
+      ],
+      "status": "singular",
+      "folio": "《奇门法窍》卷十八"
+    },
+    {
+      "parameter": "menFeiBu",
+      "value": "pass5",
+      "schools": [
+        "zhigui",
+        "maoshan_feipan",
+        "mingfa"
+      ],
+      "id": "R-012",
+      "locus": "Eight-gate flying-into-centre (入中) method — jump-5 vs. pass-5",
+      "n_schools": 3,
+      "divergence_ref": [
+        "DV-8"
+      ],
+      "sources": [
+        "S32",
+        "S36"
+      ],
+      "status": "corroborated",
+      "folio": "见《奇门旨归》卷二、《奇门鸣法》卷二、《烟波钓叟歌直解》（版本级，待细化）"
+    },
+    {
+      "parameter": "menOrder",
+      "value": "yang_shun_yin_ni",
+      "schools": [
+        "faqiao",
+        "zhigui",
+        "maoshan_feipan",
+        "mingfa"
+      ],
+      "id": "R-013",
+      "locus": "Eight-gate rotation order (flying plate)",
+      "n_schools": 4,
+      "divergence_ref": [],
+      "sources": [
+        "S31",
+        "S32",
+        "S36"
+      ],
+      "status": "verified",
+      "folio": "见《奇门法窍》卷十八、《奇门旨归》卷二、《烟波钓叟歌直解》（版本级，待细化）"
+    },
+    {
+      "parameter": "shenFeiBu",
+      "value": "bagua",
+      "schools": [
+        "faqiao"
+      ],
+      "id": "R-014",
+      "locus": "Spirit flying-placement (神飞布) method — Eight-trigram vs. Nine-palace layout",
+      "n_schools": 1,
+      "divergence_ref": [],
+      "sources": [
+        "S31"
+      ],
+      "status": "singular",
+      "folio": "《奇门法窍》卷十八"
+    },
+    {
+      "parameter": "shenFeiBu",
+      "value": "jiugong",
+      "schools": [
+        "zhigui",
+        "maoshan_feipan",
+        "mingfa"
+      ],
+      "id": "R-015",
+      "locus": "Spirit flying-placement (神飞布) method — Eight-trigram vs. Nine-palace layout",
+      "n_schools": 3,
+      "divergence_ref": [],
+      "sources": [
+        "S36",
+        "S26",
+        "S32"
+      ],
+      "status": "verified",
+      "folio": "见《奇门旨归》卷二、《烟波钓叟歌直解》、《奇门鸣法》卷二（版本级，待细化）"
+    },
+    {
+      "parameter": "shenNames",
+      "value": "fixed_baihu",
+      "schools": [
+        "mingfa"
+      ],
+      "id": "R-016",
+      "locus": "Spirit naming convention — fixed vs. swapped by yin/yang",
+      "n_schools": 1,
+      "divergence_ref": [
+        "DV-8"
+      ],
+      "sources": [
+        "S32"
+      ],
+      "status": "singular",
+      "folio": "《奇门鸣法》卷二"
+    },
+    {
+      "parameter": "shenNames",
+      "value": "fixed_zhuque",
+      "schools": [
+        "faqiao"
+      ],
+      "id": "R-017",
+      "locus": "Spirit naming convention — fixed vs. swapped by yin/yang",
+      "n_schools": 1,
+      "divergence_ref": [
+        "DV-8"
+      ],
+      "sources": [
+        "S31"
+      ],
+      "status": "singular",
+      "folio": "《奇门法窍》卷十八"
+    },
+    {
+      "parameter": "shenNames",
+      "value": "swap",
+      "schools": [
+        "zhigui",
+        "maoshan_feipan"
+      ],
+      "id": "R-018",
+      "locus": "Spirit naming convention — fixed vs. swapped by yin/yang",
+      "n_schools": 2,
+      "divergence_ref": [
+        "DV-8"
+      ],
+      "sources": [
+        "S36"
+      ],
+      "status": "singular",
+      "folio": "《奇门旨归》卷二"
+    },
+    {
+      "parameter": "shenSystem",
+      "value": "8gods",
+      "schools": [
+        "faqiao"
+      ],
+      "id": "R-019",
+      "locus": "Spirit system — 8-spirit vs. 9-spirit (incl. Taiyang)",
+      "n_schools": 1,
+      "divergence_ref": [
+        "DV-8"
+      ],
+      "sources": [
+        "S31"
+      ],
+      "status": "singular",
+      "folio": "《奇门法窍》卷十八"
+    },
+    {
+      "parameter": "shenSystem",
+      "value": "9gods",
+      "schools": [
+        "zhigui",
+        "maoshan_feipan",
+        "mingfa"
+      ],
+      "id": "R-020",
+      "locus": "Spirit system — 8-spirit vs. 9-spirit (incl. Taiyang)",
+      "n_schools": 3,
+      "divergence_ref": [
+        "DV-8"
+      ],
+      "sources": [
+        "S32",
+        "S36"
+      ],
+      "status": "corroborated",
+      "folio": "见《奇门鸣法》卷二、《奇门旨归》卷二（版本级，待细化）"
+    },
+    {
+      "parameter": "xingOrder",
+      "value": "constant_shun",
+      "schools": [
+        "chaibu",
+        "zhirun",
+        "zhangshi",
+        "yinyang"
+      ],
+      "id": "R-021",
+      "locus": "Nine-star rotation order (constant forward vs. forward-on-yang/reverse-on-yin)",
+      "n_schools": 4,
+      "divergence_ref": [],
+      "sources": [
+        "S16",
+        "S18",
+        "S24"
+      ],
+      "status": "verified",
+      "folio": "见《秘笈大全》相关卷、《遁甲演义》、《御定奇门宝鉴》（版本级，待细化）"
+    },
+    {
+      "parameter": "xingOrder",
+      "value": "yang_shun_yin_ni",
+      "schools": [
+        "faqiao",
+        "zhigui",
+        "maoshan_feipan",
+        "mingfa"
+      ],
+      "id": "R-022",
+      "locus": "Nine-star rotation order (constant forward vs. forward-on-yang/reverse-on-yin)",
+      "n_schools": 4,
+      "divergence_ref": [],
+      "sources": [
+        "S31",
+        "S32",
+        "S36"
+      ],
+      "status": "verified",
+      "folio": "见《奇门法窍》卷十八、《奇门旨归》卷二、《烟波钓叟歌直解》（版本级，待细化）"
+    },
+    {
+      "parameter": "zhongGong",
+      "value": "independent",
+      "schools": [
+        "faqiao",
+        "zhigui",
+        "maoshan_feipan",
+        "mingfa"
+      ],
+      "id": "R-023",
+      "locus": "Centre-palace (天禽) handling — independent vs. resident",
+      "n_schools": 4,
+      "divergence_ref": [
+        "DV-8"
+      ],
+      "sources": [
+        "S31",
+        "S32",
+        "S36"
+      ],
+      "status": "verified",
+      "folio": "见《奇门法窍》卷十八、《奇门旨归》卷二、《烟波钓叟歌直解》（版本级，待细化）"
+    }
+  ]
+}

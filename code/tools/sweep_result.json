@@ -1,0 +1,48 @@
+{
+  "S": 288,
+  "pairs": 28,
+  "records": 45302,
+  "pct": 100,
+  "k": 9,
+  "benchCovered": [
+    "DV-1",
+    "DV-2",
+    "DV-3",
+    "DV-9",
+    "DV-4",
+    "DV-5",
+    "DV-6",
+    "DV-8",
+    "DV-10"
+  ],
+  "causes": [
+    "centre_stem",
+    "digan",
+    "dingju",
+    "feipan_noji",
+    "jigong",
+    "kongwang",
+    "men",
+    "shen",
+    "tianpan",
+    "value_envoy",
+    "xing"
+  ],
+  "N": 23,
+  "subSweep": {
+    "k": 9,
+    "benchCovered": [
+      "DV-1",
+      "DV-2",
+      "DV-3",
+      "DV-9",
+      "DV-4",
+      "DV-5",
+      "DV-6",
+      "DV-8",
+      "DV-10"
+    ],
+    "dv17Observed": true,
+    "shichen": 12
+  }
+}

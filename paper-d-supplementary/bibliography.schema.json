@@ -1,0 +1,94 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "bibliography",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "count",
+    "items"
+  ],
+  "properties": {
+    "schema_version": {
+      "type": "string"
+    },
+    "count": {
+      "type": "integer"
+    },
+    "items": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "title",
+          "author",
+          "dynasty",
+          "category",
+          "verif"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^S\\d{2}$"
+          },
+          "title": {
+            "type": "string"
+          },
+          "author": {
+            "type": "string"
+          },
+          "dynasty": {
+            "type": "string"
+          },
+          "date_attribution": {
+            "type": "string"
+          },
+          "lineage": {
+            "type": "string"
+          },
+          "edition": {
+            "type": "string"
+          },
+          "holding_library": {
+            "type": "string"
+          },
+          "witness": {
+            "type": "string"
+          },
+          "url": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "accessed": {
+            "type": "string"
+          },
+          "call_number": {
+            "type": ["string", "null"]
+          },
+          "isbn": {
+            "type": ["string", "null"]
+          },
+          "verif": {
+            "type": "string",
+            "enum": [
+              "verified",
+              "partial",
+              "disputed"
+            ]
+          },
+          "category": {
+            "type": "string",
+            "enum": [
+              "canonical",
+              "context",
+              "related",
+              "modern"
+            ]
+          }
+        }
+      }
+    }
+  }
+}

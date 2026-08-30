@@ -1,0 +1,21 @@
+{
+  "name": "qimen-meihua-engine",
+  "version": "1.0.0",
+  "description": "Dependency-free JavaScript engine and executable test suite for Qimen Dunjia and Meihua Yishu chart construction.",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node tests/qimen-core.js && node tests/qimen-zhuanpan.js && node tests/qimen-feipan.js && node tests/test_meihua.js && node tests/meihua.js && node tests/transcription_corpus.js && node tools/render_rules.js",
+    "sweep": "node tools/eval_sweep.js",
+    "example": "node tools/dataset_d_example.js",
+    "render": "node tools/render_rules.js"
+  },
+  "devDependencies": {
+    "ajv": "^8.20.0"
+  },
+  "dependencies": {
+    "puppeteer-core": "^23.11.1"
+  }
+}
