@@ -1,8 +1,0 @@
-file,description,records,sha256
-rules_corpus.json,23 rule branches (8-school config) with per-record sources, folio,c0e442e27ed847910701409a3bf39ac6ddbcb3a5ad139fbdab464be856fc4266, divergence_ref,23,c0e442e27ed847910701409a3bf39ac6ddbcb3a5ad139fbdab464be856fc4266
-divergence_benchmark.json,18 divergence records (14 Qimen + 4 Meihua) with per-side source evidence and loci, plus 3 corpus-quality notes,1cdf41c045cf6f49ae8068f24fcc930a0b76ddb173bca5645b1b4724d6266b44,1cdf41c045cf6f49ae8068f24fcc930a0b76ddb173bca5645b1b4724d6266b44
-bibliography.json,44 source records (canonical/context/related/modern) with author, dynasty,5aa49fd286ecdd02c3bfedde67fb04b8bf674c71ce9197aeadb7b71f7604ae95, holding library, call_number, isbn, access date,44,5aa49fd286ecdd02c3bfedde67fb04b8bf674c71ce9197aeadb7b71f7604ae95
-rules_corpus.schema.json,JSON Schema for rules_corpus.json,1,0cb8cfaea4597e09ab42cf9815ec01071329fca4fc4964045ac835956d68e1af
-divergence_benchmark.schema.json,JSON Schema for divergence_benchmark.json,1,280e03ab95aa701fa2f0881c5fb01fb0dced0bdb2af75da594bc29798596dc83
-bibliography.schema.json,JSON Schema for bibliography.json,1,85777ccf1a2e2862c06e6a714e119348504ff0055367758f455914d56e3cdedb
-datacite.json,DataCite metadata for the release,1,342f55129e6b604981bbd7cda6a0da6b5b88b7abcc52d0a4ddf03a6a1210e524

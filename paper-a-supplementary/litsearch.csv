@@ -1,9 +1,0 @@
-﻿# Literature search log — supporting paper §3.2 (n1–n4)
-# Source: OpenAlex open scholarly graph (https://api.openalex.org), fetched 2026-08-15
-# OpenAlex is used here as a transparent, reproducible proxy. The author should
-#   re-run the identical queries in Scopus and Web of Science prior to submission.
-# Column: query_label, scope, openalex_filter, hits, paper_symbol
-"Qimen Dunjia — total", full-text, "search:""Qimen Dunjia"" OR ""Qi Men Dun Jia"" OR ""Chi Men Tun Chia""", 58, n1
-"Qimen Dunjia — dedicated", title-only, "filter:title.search:""Qimen Dunjia"" OR title.search:""Qi Men Dun Jia""", 11, n3
-"Meihua Yishu — total", full-text, "search:""Meihua Yishu"" OR (""plum blossom"" AND (""Yijing"" OR ""I Ching""))", 84, n2
-"Meihua Yishu — dedicated", title-only, "filter:title.search:""Meihua Yishu"" OR (title.search:""plum blossom"" AND title.search:""I Ching"")", 1, n4
