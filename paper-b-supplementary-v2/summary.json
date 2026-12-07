@@ -1,0 +1,788 @@
+{
+ "node_counts": {
+  "Manual": 44,
+  "Edition": 44,
+  "School": 8,
+  "Locus": 10,
+  "Symbol": 87,
+  "SymbolSet": 11,
+  "Rule": 43,
+  "Verification": 43,
+  "Section": 99
+ },
+ "node_total": 389,
+ "edge_counts": {
+  "APPLIES_TO": 45,
+  "ATTESTED_BY": 108,
+  "AT_LOCUS": 39,
+  "BELONGS_TO": 32,
+  "DEPENDS_ON": 11,
+  "DIVERGES_FROM": 22,
+  "HAS_EDITION": 44,
+  "HAS_SECTION": 99,
+  "INSTANCES": 61,
+  "MANIPULATES": 18,
+  "MEMBER_OF": 87,
+  "VALIDATED_BY": 43
+ },
+ "edge_total": 609,
+ "source_status_counts": {
+  "verified": 36,
+  "partial": 7,
+  "disputed": 1
+ },
+ "corpus_groups": {
+  "qimen_manuals": 21,
+  "meihua_and_related": 9,
+  "foundational_classics": 10,
+  "modern_scholarship": 4
+ },
+ "default_status_by_regime": {
+  "R0": {
+   "verified>=3": 12,
+   "corroborated-2": 4,
+   "single-source": 1,
+   "reported-only": 0,
+   "unverified-mainstream": 4,
+   "lost-apocryphal": 0
+  },
+  "R1": {
+   "verified>=3": 11,
+   "corroborated-2": 4,
+   "single-source": 2,
+   "reported-only": 0,
+   "unverified-mainstream": 4,
+   "lost-apocryphal": 0
+  },
+  "R2": {
+   "verified>=3": 9,
+   "corroborated-2": 3,
+   "single-source": 5,
+   "reported-only": 0,
+   "unverified-mainstream": 4,
+   "lost-apocryphal": 0
+  },
+  "R3": {
+   "verified>=3": 7,
+   "corroborated-2": 5,
+   "single-source": 5,
+   "reported-only": 0,
+   "unverified-mainstream": 4,
+   "lost-apocryphal": 0
+  }
+ },
+ "all_status_primary": {
+  "verified>=3": 12,
+  "corroborated-2": 11,
+  "single-source": 11,
+  "reported-only": 5,
+  "unverified-mainstream": 4,
+  "lost-apocryphal": 0
+ },
+ "verified_ge3_default_primary": [
+  "DV-3",
+  "DV-4",
+  "DV-5",
+  "DV-7",
+  "DV-9",
+  "DV-11",
+  "DV-13",
+  "DV-15",
+  "DV-17"
+ ],
+ "verified_ge3_variant_primary": [
+  "R-DV-3-v",
+  "R-DV-10-v",
+  "R-DV-14-v"
+ ],
+ "robust_verified_all_regimes": [
+  "R-DV-10-v",
+  "R-DV-11",
+  "R-DV-13",
+  "R-DV-15",
+  "R-DV-17",
+  "R-DV-3",
+  "R-DV-3-v",
+  "R-DV-4",
+  "R-DV-9"
+ ],
+ "downgraded_r1_to_r3": [
+  {
+   "rule": "R-DV-2",
+   "n_r1": 2,
+   "n_r3": 1,
+   "status_r1": "corroborated-2",
+   "status_r3": "single-source"
+  },
+  {
+   "rule": "R-DV-2-v",
+   "n_r1": 2,
+   "n_r3": 1,
+   "status_r1": "corroborated-2",
+   "status_r3": "single-source"
+  },
+  {
+   "rule": "R-DV-5",
+   "n_r1": 3,
+   "n_r3": 2,
+   "status_r1": "verified>=3",
+   "status_r3": "corroborated-2"
+  },
+  {
+   "rule": "R-DV-5-v",
+   "n_r1": 2,
+   "n_r3": 1,
+   "status_r1": "corroborated-2",
+   "status_r3": "single-source"
+  },
+  {
+   "rule": "R-DV-7",
+   "n_r1": 6,
+   "n_r3": 2,
+   "status_r1": "verified>=3",
+   "status_r3": "corroborated-2"
+  },
+  {
+   "rule": "R-DV-12",
+   "n_r1": 3,
+   "n_r3": 2,
+   "status_r1": "verified>=3",
+   "status_r3": "corroborated-2"
+  },
+  {
+   "rule": "R-DV-13-v",
+   "n_r1": 4,
+   "n_r3": 2,
+   "status_r1": "verified>=3",
+   "status_r3": "corroborated-2"
+  },
+  {
+   "rule": "R-DV-14",
+   "n_r1": 3,
+   "n_r3": 1,
+   "status_r1": "verified>=3",
+   "status_r3": "single-source"
+  },
+  {
+   "rule": "R-DV-14-v",
+   "n_r1": 3,
+   "n_r3": 2,
+   "status_r1": "verified>=3",
+   "status_r3": "corroborated-2"
+  },
+  {
+   "rule": "R-DV-16",
+   "n_r1": 2,
+   "n_r3": 1,
+   "status_r1": "corroborated-2",
+   "status_r3": "single-source"
+  },
+  {
+   "rule": "R-DV-16-v",
+   "n_r1": 2,
+   "n_r3": 1,
+   "status_r1": "corroborated-2",
+   "status_r3": "single-source"
+  }
+ ],
+ "rows_where_both_sides_verified": [
+  "DV-3"
+ ],
+ "stance_role_counts": {
+  "asserts": 93,
+  "parallel_locus": 4,
+  "reports_variant": 4,
+  "commentary": 5,
+  "grounds": 2
+ },
+ "attestations_total": 108,
+ "sources_cited_on_both_sides": [
+  "S15",
+  "S18",
+  "S21",
+  "S24",
+  "S28"
+ ],
+ "rules_by_school": {
+  "bazi": 3,
+  "zhuanpan": 25,
+  "feipan": 7,
+  "qimen": 3,
+  "liuyao": 1,
+  "maoshan": 2,
+  "meihua": 4
+ },
+ "dependency_edges_by_confidence": {
+  "definitional": 4,
+  "documented": 6,
+  "presumed": 1
+ },
+ "unresolved_holdings": [
+  "S10",
+  "S29",
+  "S30",
+  "S33",
+  "S34",
+  "S35",
+  "S38"
+ ],
+ "rules_asserting_partial_or_disputed_sources": [
+  "R-DV-7-v"
+ ],
+ "verified_ge3_rules_resting_on_partial_sources": [],
+ "cq_answers": {
+  "CQ1": [
+   {
+    "source": "S09",
+    "title": "《景祐遁甲符應經》",
+    "locus": "juan shang: dingju",
+    "role": "asserts",
+    "strength": "corroborating"
+   },
+   {
+    "source": "S40",
+    "title": "《武經總要》前集、後集",
+    "locus": "juan shou: qimen",
+    "role": "asserts",
+    "strength": "corroborating"
+   },
+   {
+    "source": "S18",
+    "title": "《遁甲演義》",
+    "locus": "juan shang: dingju",
+    "role": "asserts",
+    "strength": "explicit"
+   },
+   {
+    "source": "S19",
+    "title": "《武備志》卷一百七十七至一百七十八（占度載·占·奇門）",
+    "locus": "juan 177-178: qimen",
+    "role": "asserts",
+    "strength": "explicit"
+   },
+   {
+    "source": "S24",
+    "title": "《御定奇門寶鑑》（附《詮》《旨歸》）",
+    "locus": "juan shang: dingju",
+    "role": "asserts",
+    "strength": "explicit"
+   },
+   {
+    "source": "S28",
+    "title": "《奇門遁甲統宗》",
+    "locus": "juan 1: dingju",
+    "role": "asserts",
+    "strength": "explicit"
+   }
+  ],
+  "CQ2": [
+   {
+    "register_row": "DV-11",
+    "n_count_only": 3,
+    "n_genealogical": 3
+   },
+   {
+    "register_row": "DV-13",
+    "n_count_only": 4,
+    "n_genealogical": 4
+   },
+   {
+    "register_row": "DV-15",
+    "n_count_only": 4,
+    "n_genealogical": 4
+   },
+   {
+    "register_row": "DV-17",
+    "n_count_only": 6,
+    "n_genealogical": 5
+   },
+   {
+    "register_row": "DV-3",
+    "n_count_only": 3,
+    "n_genealogical": 3
+   },
+   {
+    "register_row": "DV-4",
+    "n_count_only": 3,
+    "n_genealogical": 3
+   },
+   {
+    "register_row": "DV-5",
+    "n_count_only": 3,
+    "n_genealogical": 3
+   },
+   {
+    "register_row": "DV-7",
+    "n_count_only": 6,
+    "n_genealogical": 3
+   },
+   {
+    "register_row": "DV-9",
+    "n_count_only": 3,
+    "n_genealogical": 3
+   }
+  ],
+  "CQ3": [
+   {
+    "register_row": "DV-1",
+    "position": "default",
+    "asserting_schools": [
+     "ziping"
+    ]
+   },
+   {
+    "register_row": "DV-1",
+    "position": "variant",
+    "asserting_schools": [
+     "zhuanpan"
+    ]
+   },
+   {
+    "register_row": "DV-10",
+    "position": "default",
+    "asserting_schools": [
+     "zhuanpan"
+    ]
+   },
+   {
+    "register_row": "DV-10",
+    "position": "variant",
+    "asserting_schools": [
+     "liuyao",
+     "ziping"
+    ]
+   },
+   {
+    "register_row": "DV-11",
+    "position": "default",
+    "asserting_schools": [
+     "zhuanpan"
+    ]
+   },
+   {
+    "register_row": "DV-12",
+    "position": "default",
+    "asserting_schools": [
+     "maoshan",
+     "zhuanpan"
+    ]
+   },
+   {
+    "register_row": "DV-12",
+    "position": "variant",
+    "asserting_schools": [
+     "zhuanpan"
+    ]
+   },
+   {
+    "register_row": "DV-13",
+    "position": "default",
+    "asserting_schools": [
+     "feipan",
+     "zhuanpan"
+    ]
+   },
+   {
+    "register_row": "DV-13",
+    "position": "variant",
+    "asserting_schools": [
+     "zhuanpan"
+    ]
+   },
+   {
+    "register_row": "DV-14",
+    "position": "default",
+    "asserting_schools": [
+     "zhuanpan"
+    ]
+   },
+   {
+    "register_row": "DV-14",
+    "position": "variant",
+    "asserting_schools": [
+     "zhuanpan"
+    ]
+   },
+   {
+    "register_row": "DV-15",
+    "position": "default",
+    "asserting_schools": [
+     "feipan",
+     "qimen",
+     "zhuanpan"
+    ]
+   },
+   {
+    "register_row": "DV-15",
+    "position": "v1",
+    "asserting_schools": [
+     "zhuanpan"
+    ]
+   },
+   {
+    "register_row": "DV-15",
+    "position": "v2",
+    "asserting_schools": [
+     "feipan"
+    ]
+   },
+   {
+    "register_row": "DV-16",
+    "position": "default",
+    "asserting_schools": [
+     "zhuanpan"
+    ]
+   },
+   {
+    "register_row": "DV-16",
+    "position": "variant",
+    "asserting_schools": [
+     "zhuanpan"
+    ]
+   },
+   {
+    "register_row": "DV-17",
+    "position": "default",
+    "asserting_schools": [
+     "feipan",
+     "zhuanpan"
+    ]
+   },
+   {
+    "register_row": "DV-17",
+    "position": "variant",
+    "asserting_schools": [
+     "maoshan"
+    ]
+   },
+   {
+    "register_row": "DV-2",
+    "position": "default",
+    "asserting_schools": [
+     "zhuanpan"
+    ]
+   },
+   {
+    "register_row": "DV-2",
+    "position": "variant",
+    "asserting_schools": [
+     "zhuanpan"
+    ]
+   },
+   {
+    "register_row": "DV-3",
+    "position": "default",
+    "asserting_schools": [
+     "feipan",
+     "qimen"
+    ]
+   },
+   {
+    "register_row": "DV-3",
+    "position": "variant",
+    "asserting_schools": [
+     "zhuanpan"
+    ]
+   },
+   {
+    "register_row": "DV-4",
+    "position": "default",
+    "asserting_schools": [
+     "zhuanpan"
+    ]
+   },
+   {
+    "register_row": "DV-4",
+    "position": "variant",
+    "asserting_schools": [
+     "zhuanpan"
+    ]
+   },
+   {
+    "register_row": "DV-5",
+    "position": "default",
+    "asserting_schools": [
+     "zhuanpan"
+    ]
+   },
+   {
+    "register_row": "DV-5",
+    "position": "variant",
+    "asserting_schools": [
+     "zhuanpan"
+    ]
+   },
+   {
+    "register_row": "DV-6",
+    "position": "default",
+    "asserting_schools": [
+     "zhuanpan"
+    ]
+   },
+   {
+    "register_row": "DV-6",
+    "position": "variant",
+    "asserting_schools": [
+     "zhuanpan"
+    ]
+   },
+   {
+    "register_row": "DV-7",
+    "position": "default",
+    "asserting_schools": [
+     "zhuanpan"
+    ]
+   },
+   {
+    "register_row": "DV-7",
+    "position": "variant",
+    "asserting_schools": [
+     "qimen"
+    ]
+   },
+   {
+    "register_row": "DV-8",
+    "position": "default",
+    "asserting_schools": [
+     "feipan"
+    ]
+   },
+   {
+    "register_row": "DV-8",
+    "position": "variant",
+    "asserting_schools": [
+     "feipan"
+    ]
+   },
+   {
+    "register_row": "DV-9",
+    "position": "default",
+    "asserting_schools": [
+     "zhuanpan"
+    ]
+   },
+   {
+    "register_row": "MV-1",
+    "position": "default",
+    "asserting_schools": [
+     "meihua"
+    ]
+   },
+   {
+    "register_row": "MV-2",
+    "position": "default",
+    "asserting_schools": [
+     "meihua"
+    ]
+   },
+   {
+    "register_row": "MV-3",
+    "position": "default",
+    "asserting_schools": [
+     "meihua"
+    ]
+   },
+   {
+    "register_row": "MV-4",
+    "position": "default",
+    "asserting_schools": [
+     "meihua",
+     "ziping"
+    ]
+   }
+  ],
+  "CQ4": [
+   {
+    "role": "asserts",
+    "n": 1,
+    "sources": [
+     "《奇門遁甲元靈經》"
+    ]
+   },
+   {
+    "role": "reports_variant",
+    "n": 4,
+    "sources": [
+     "《奇門遁甲統宗》",
+     "《御定奇門寶鑑》（附《詮》《旨歸》）",
+     "《煙波釣叟歌句解》",
+     "《遁甲演義》"
+    ]
+   }
+  ],
+  "CQ5": [
+   {
+    "register_row": "DV-12",
+    "position": "default",
+    "witnesses_role_aware": 3,
+    "witnesses_strict": 2,
+    "status_role_aware": "verified>=3",
+    "status_strict": "corroborated-2"
+   },
+   {
+    "register_row": "DV-13",
+    "position": "variant",
+    "witnesses_role_aware": 4,
+    "witnesses_strict": 2,
+    "status_role_aware": "verified>=3",
+    "status_strict": "corroborated-2"
+   },
+   {
+    "register_row": "DV-14",
+    "position": "default",
+    "witnesses_role_aware": 3,
+    "witnesses_strict": 1,
+    "status_role_aware": "verified>=3",
+    "status_strict": "single-source"
+   },
+   {
+    "register_row": "DV-14",
+    "position": "variant",
+    "witnesses_role_aware": 3,
+    "witnesses_strict": 2,
+    "status_role_aware": "verified>=3",
+    "status_strict": "corroborated-2"
+   },
+   {
+    "register_row": "DV-16",
+    "position": "default",
+    "witnesses_role_aware": 2,
+    "witnesses_strict": 1,
+    "status_role_aware": "corroborated-2",
+    "status_strict": "single-source"
+   },
+   {
+    "register_row": "DV-16",
+    "position": "variant",
+    "witnesses_role_aware": 2,
+    "witnesses_strict": 1,
+    "status_role_aware": "corroborated-2",
+    "status_strict": "single-source"
+   },
+   {
+    "register_row": "DV-2",
+    "position": "default",
+    "witnesses_role_aware": 2,
+    "witnesses_strict": 1,
+    "status_role_aware": "corroborated-2",
+    "status_strict": "single-source"
+   },
+   {
+    "register_row": "DV-2",
+    "position": "variant",
+    "witnesses_role_aware": 2,
+    "witnesses_strict": 1,
+    "status_role_aware": "corroborated-2",
+    "status_strict": "single-source"
+   },
+   {
+    "register_row": "DV-5",
+    "position": "default",
+    "witnesses_role_aware": 3,
+    "witnesses_strict": 2,
+    "status_role_aware": "verified>=3",
+    "status_strict": "corroborated-2"
+   },
+   {
+    "register_row": "DV-5",
+    "position": "variant",
+    "witnesses_role_aware": 2,
+    "witnesses_strict": 1,
+    "status_role_aware": "corroborated-2",
+    "status_strict": "single-source"
+   },
+   {
+    "register_row": "DV-7",
+    "position": "default",
+    "witnesses_role_aware": 6,
+    "witnesses_strict": 2,
+    "status_role_aware": "verified>=3",
+    "status_strict": "corroborated-2"
+   }
+  ],
+  "CQ6": [
+   {
+    "symbol_set": "jiuxing",
+    "n_symbols": 9,
+    "members": [
+     "天蓬",
+     "天任",
+     "天衝",
+     "天輔",
+     "天英",
+     "天芮",
+     "天柱",
+     "天心",
+     "天禽"
+    ]
+   }
+  ],
+  "CQ6b": [
+   {
+    "source": "S09",
+    "locus": "juan 2: jiuxing"
+   },
+   {
+    "source": "S09",
+    "locus": "juan 2: tianpan"
+   },
+   {
+    "source": "S16",
+    "locus": "juan 2: jiuxing"
+   },
+   {
+    "source": "S16",
+    "locus": "juan 2: tianpan"
+   },
+   {
+    "source": "S18",
+    "locus": "juan 2: jiuxing"
+   },
+   {
+    "source": "S18",
+    "locus": "juan 2: tianpan juguan"
+   },
+   {
+    "source": "S21",
+    "locus": "juan 3: jiuxing"
+   },
+   {
+    "source": "S21",
+    "locus": "juan 3: tianpan"
+   },
+   {
+    "source": "S24",
+    "locus": "juan 2: tianpan"
+   },
+   {
+    "source": "S24",
+    "locus": "juan 2: tianpan juguan"
+   },
+   {
+    "source": "S28",
+    "locus": "juan 4: jiuxing"
+   },
+   {
+    "source": "S28",
+    "locus": "juan 4: tianpan"
+   },
+   {
+    "source": "S31",
+    "locus": "juan 18: tianpan juguan"
+   },
+   {
+    "source": "S32",
+    "locus": "juan 2: tianpan"
+   },
+   {
+    "source": "S36",
+    "locus": "juan 2: jiuxing"
+   },
+   {
+    "source": "S36",
+    "locus": "juan 2: tianpan juguan"
+   }
+  ]
+ },
+ "cq_schema_check": "PASS"
+}

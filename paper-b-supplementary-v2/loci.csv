@@ -1,0 +1,11 @@
+﻿id,system,step_zh,step_pinyin,step_en,plate,symbol_sets
+"D0","qimen","定時","dingshi","time determination (year pillar turnover)","","tiangan|dizhi"
+"D1","qimen","定局","dingju","bureau determination","","tiangan|dizhi"
+"D2a","qimen","地盤","dipan","earth plate (fixed stems and palaces)","earth","sanqi_liuyi|jiugong"
+"D2b","qimen","天盤","tianpan","heaven plate (stars and heaven stems)","heaven","jiuxing|sanqi_liuyi"
+"D3","qimen","人盤","renpan","human plate (gates)","human","bamen"
+"D4","qimen","神盤","shenpan","spirit plate (eight or nine spirits)","spirit","bashen_jiushen"
+"D5","qimen","空亡","kongwang","void handling","","tiangan|dizhi"
+"M2","meihua","本卦","bengua","primary hexagram derivation","","xiantian_bagua"
+"M3","meihua","體用","tiyong","body and usage partition","","tiyong|wuxing"
+"M4","meihua","應期卦象","yingqi guaxiang","response period and imagery","","xiantian_bagua|wuxing|dizhi"

@@ -1,0 +1,31 @@
+sample_id,register_id,position,system,source_id,locator,symbol_set,stance_role,evidence_strength,note
+IAA-01,DV-1,variant,qimen,S09,juan shang: dingju,,asserts,explicit,first lunar month
+IAA-02,DV-10,variant,qimen,S17,juan zhong: kongwang,,asserts,explicit,plain void (Bazi text)
+IAA-03,DV-11,variant,qimen,S21,juan 2: zhuwen,jiugong,commentary,explicit,duplicated centre stem in the interlinear commentary
+IAA-04,DV-12,default,qimen,S18,juan 1: sanyuan ge,,asserts,explicit,corrected reading
+IAA-05,DV-12,variant,qimen,S16,juan shou: zhu,,asserts,explicit,ji/ding and xiaoman/yushui confusion in the commentary
+IAA-06,DV-13,variant,qimen,S09,juan 2: jiuxing,jiuxing,asserts,explicit,stars rotate
+IAA-07,DV-13,variant,qimen,S28,juan 4: jiuxing,jiuxing,parallel_locus,explicit,same manual also lays the stars out by rotation
+IAA-08,DV-14,variant,qimen,S09,juan 2: renpan,bamen,asserts,explicit,uniform clockwise
+IAA-09,DV-15,v1,qimen,S21,juan 3: jiushen,bashen_jiushen,asserts,explicit,baihu and xuanwu
+IAA-10,DV-15,v2,qimen,S36,juan 2: jiushen including taichang,bashen_jiushen,asserts,explicit,ninefold set with taichang
+IAA-11,DV-16,variant,qimen,S18,juan 1: chaoshen,,asserts,explicit,
+IAA-12,DV-17,variant,qimen,S26,juan 2: Maoshan zhu,dizhi,asserts,explicit,day pillar (Mao-shan method)
+IAA-13,DV-2,variant,qimen,S16,juan 1: sanyuan ge,,asserts,explicit,any jia-ji head
+IAA-14,DV-3,default,qimen,S31,juan 18: jiuzi jing zhong wu,,asserts,explicit,
+IAA-15,DV-3,variant,qimen,S18,juan 2: zhirun,,asserts,explicit,zhi-run
+IAA-16,DV-4,variant,qimen,S18,juan 2: dipan,sanqi_liuyi,asserts,explicit,appended to palace 2
+IAA-17,DV-5,variant,qimen,S16,juan 2: tianpan,jiuxing,asserts,explicit,fixed as ren
+IAA-18,DV-6,variant,qimen,S18,juan 3: zhishi men,bamen,asserts,explicit,"death gate hard-coded; same manual, second locus"
+IAA-19,DV-7,default,qimen,S18,juan shang: dingju,,asserts,explicit,lodged in kun-2
+IAA-20,DV-7,variant,qimen,S16,juan 1,,reports_variant,explicit,cites the variant without adopting it
+IAA-21,DV-7,variant,qimen,S29,juan to be supplied in re-verification,,asserts,explicit,"only explicit advocate: lodges in the south-west for yang, in the north-east for yin"
+IAA-22,DV-8,default,qimen,S36,juan 2: tianpan juguan,jiuxing,asserts,explicit,no residence
+IAA-23,DV-8,variant,qimen,S31,juan 18: tianpan juguan,jiuxing,asserts,explicit,opposes only fixed residence
+IAA-24,DV-9,variant,qimen,S18,juan 2: zhixing,,parallel_locus,explicit,execution interval in the same manual
+IAA-25,MV-1,default,meihua,S15,juan 2: tiyong,tiyong,asserts,explicit,five trigrams
+IAA-26,MV-1,variant,meihua,S15,juan 2: zhu,tiyong,commentary,explicit,four or six trigrams in the commentary
+IAA-27,MV-2,variant,meihua,S15,juan 1: zhu,xiantian_bagua,commentary,explicit,left unspecified in the commentary
+IAA-28,MV-3,default,meihua,S03,juan shang: Tianwen xun,xiantian_bagua,grounds,explicit,trigram-branch correspondence (foundational cosmology)
+IAA-29,MV-3,variant,meihua,S15,juan 2: zhu,xiantian_bagua,commentary,explicit,two branches in the commentary
+IAA-30,MV-4,variant,meihua,S03,juan shang: Dixing xun,wuxing,asserts,explicit,sixth month only

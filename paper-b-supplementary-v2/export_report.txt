@@ -1,0 +1,79 @@
+========================================================================
+PAPER B GRAPH EXPORT v2 (every number derived from the released CSVs)
+========================================================================
+
+Node counts:
+  Manual         44
+  Edition        44
+  School         8
+  Locus          10
+  SymbolSet      11
+  Symbol         87
+  Section        99
+  Rule           43
+  Verification   43
+  TOTAL          389
+
+Relationship counts:
+  APPLIES_TO         45
+  ATTESTED_BY        108
+  AT_LOCUS           39
+  BELONGS_TO         32
+  DEPENDS_ON         11
+  DIVERGES_FROM      22
+  HAS_EDITION        44
+  HAS_SECTION        99
+  INSTANCES          61
+  MANIPULATES        18
+  MEMBER_OF          87
+  VALIDATED_BY       43
+  TOTAL              609
+
+Attestation rows: 108  (stance roles: {'asserts': 93, 'parallel_locus': 4, 'reports_variant': 4, 'commentary': 5, 'grounds': 2})
+Sources cited on both sides of a row: ['S15', 'S18', 'S21', 'S24', 'S28']
+
+Default-position status distribution by regime (21 rows):
+  regime verified>=3  corroborated-2 single-source  reported-only  unverified-mainstream    lost-apocryphal
+  R0     12           4              1              0              4                        0
+  R1     11           4              2              0              4                        0
+  R2     11           4              2              0              4                        0
+  R3     7            5              5              0              4                        0
+
+Primary (R2) status of ALL 43 positions: {'verified>=3': 15, 'corroborated-2': 12, 'single-source': 7, 'reported-only': 5, 'unverified-mainstream': 4, 'lost-apocryphal': 0}
+
+Default positions verified>=3 (primary): ['DV-3', 'DV-4', 'DV-5', 'DV-7', 'DV-9', 'DV-11', 'DV-12', 'DV-13', 'DV-14', 'DV-15', 'DV-17']
+Variant positions verified>=3 (primary): ['R-DV-3-v', 'R-DV-10-v', 'R-DV-13-v', 'R-DV-14-v']
+Rows with both sides verified>=3: ['DV-13', 'DV-14', 'DV-3']
+Positions verified>=3 in every regime: ['R-DV-10-v', 'R-DV-11', 'R-DV-13', 'R-DV-15', 'R-DV-17', 'R-DV-3', 'R-DV-3-v', 'R-DV-4', 'R-DV-9']
+
+Positions whose status changes R1 -> R3:
+  R-DV-2       n: 2 -> 1   corroborated-2 -> single-source
+  R-DV-2-v     n: 2 -> 1   corroborated-2 -> single-source
+  R-DV-5       n: 3 -> 2   verified>=3 -> corroborated-2
+  R-DV-5-v     n: 2 -> 1   corroborated-2 -> single-source
+  R-DV-7       n: 6 -> 2   verified>=3 -> corroborated-2
+  R-DV-12      n: 3 -> 2   verified>=3 -> corroborated-2
+  R-DV-13-v    n: 4 -> 2   verified>=3 -> corroborated-2
+  R-DV-14      n: 3 -> 1   verified>=3 -> single-source
+  R-DV-14-v    n: 3 -> 2   verified>=3 -> corroborated-2
+  R-DV-16      n: 2 -> 1   corroborated-2 -> single-source
+  R-DV-16-v    n: 2 -> 1   corroborated-2 -> single-source
+
+Rules by school (APPLIES_TO): {'bazi': 3, 'zhuanpan': 25, 'feipan': 7, 'qimen': 3, 'liuyao': 1, 'maoshan': 2, 'meihua': 4}
+Dependency edges by confidence: {'definitional': 4, 'documented': 2, 'presumed': 5}
+Unresolved holdings: ['S10', 'S29', 'S30', 'S33', 'S34', 'S35', 'S38']
+Rules asserting partial/disputed sources: ['R-DV-7-v']
+verified>=3 rules resting on a partial/disputed source: []
+
+Competency questions (answers simulated on the released instance):
+  CQ1: [{"source": "S09", "title": "《景祐遁甲符應經》", "locus": "juan shang: dingju", "role": "asserts", "strength": "corroborating"}, {"source": "S40", "title": "《武經總要》前集、後集", "locus": "juan shou: qimen", "role": "asserts", "strength": "corroborating"}, {"source": "S18", "title": "《遁甲演義》", "locus": "juan shang: dingju", "role": "asserts", "strength": "explicit"}, {"source": "S19", "title": "《武備志》卷一百七十七至一百七十八（占度載·占·奇門）", "locus": "juan 177-178: qimen", "role": "asserts", "strength": "explicit"}, {"source": "S24", "title": "《御定奇門寶鑑》（附《詮》《旨歸》）", "locus": "juan shang: dingju", "role": "asserts", "strength": "explicit"}, {"source": "S28", "title": "《奇門遁甲統宗》", "locus": "juan 1: dingju", "role": "asserts", "strength": "explicit"}]
+  CQ2: [{"register_row": "DV-11", "n_count_only": 3, "n_genealogical": 3}, {"register_row": "DV-12", "n_count_only": 3, "n_genealogical": 3}, {"register_row": "DV-13", "n_count_only": 4, "n_genealogical": 4}, {"register_row": "DV-14", "n_count_only": 3, "n_genealogical": 3}, {"register_row": "DV-15", "n_count_only": 4, "n_genealogical": 4}, {"register_row": "DV-17", "n_count_only": 6, "n_genealogical": 6}, {"register_row": "DV-3", "n_count_only": 3, "n_genealogical": 3}, {"register_row": "DV-4", "n_count_only": 3, "n_genealogical": 3}, {"register_row": "DV-5", "n_count_only": 3, "n_genealogical": 3}, {"register_row": "DV-7", "n_count_only": 6, "n_genealogical": 6}, {"register_row": "DV-9", "n_count_only": 3, "n_genealogical": 3}]
+  CQ3: [{"register_row": "DV-1", "position": "default", "asserting_schools": ["ziping"]}, {"register_row": "DV-1", "position": "variant", "asserting_schools": ["zhuanpan"]}, {"register_row": "DV-10", "position": "default", "asserting_schools": ["zhuanpan"]}, {"register_row": "DV-10", "position": "variant", "asserting_schools": ["liuyao", "ziping"]}, {"register_row": "DV-11", "position": "default", "asserting_schools": ["zhuanpan"]}, {"register_row": "DV-12", "position": "default", "asserting_schools": ["maoshan", "zhuanpan"]}, {"register_row": "DV-12", "position": "variant", "asserting_schools": ["zhuanpan"]}, {"register_row": "DV-13", "position": "default", "asserting_schools": ["feipan", "zhuanpan"]}, {"register_row": "DV-13", "position": "variant", "asserting_schools": ["zhuanpan"]}, {"register_row": "DV-14", "position": "default", "asserting_schools": ["zhuanpan"]}, {"register_row": "DV-14", "position": "variant", "asserting_schools": ["zhuanpan"]}, {"register_row": "DV-15", "position": "default", "asserting_schools": ["feipan", "qimen", "zhuanpan"]}, {"register_row": "DV-15", "position": "v1", "asserting_schools": ["zhuanpan"]}, {"register_row": "DV-15", "position": "v2", "asserting_schools": ["feipan"]}, {"register_row": "DV-16", "position": "default", "asserting_schools": ["zhuanpan"]}, {"register_row": "DV-16", "position": "variant", "asserting_schools": ["zhuanpan"]}, {"register_row": "DV-17", "position": "default", "asserting_schools": ["feipan", "zhuanpan"]}, {"register_row": "DV-17", "position": "variant", "asserting_schools": ["maoshan"]}, {"register_row": "DV-2", "position": "default", "asserting_schools": ["zhuanpan"]}, {"register_row": "DV-2", "position": "variant", "asserting_schools": ["zhuanpan"]}, {"register_row": "DV-3", "position": "default", "asserting_schools": ["feipan", "qimen"]}, {"register_row": "DV-3", "position": "variant", "asserting_schools": ["zhuanpan"]}, {"register_row": "DV-4", "position": "default", "asserting_schools": ["zhuanpan"]}, {"register_row": "DV-4", "position": "variant", "asserting_schools": ["zhuanpan"]}, {"register_row": "DV-5", "position": "default", "asserting_schools": ["zhuanpan"]}, {"register_row": "DV-5", "position": "variant", "asserting_schools": ["zhuanpan"]}, {"register_row": "DV-6", "position": "default", "asserting_schools": ["zhuanpan"]}, {"register_row": "DV-6", "position": "variant", "asserting_schools": ["zhuanpan"]}, {"register_row": "DV-7", "position": "default", "asserting_schools": ["zhuanpan"]}, {"register_row": "DV-7", "position": "variant", "asserting_schools": ["qimen"]}, {"register_row": "DV-8", "position": "default", "asserting_schools": ["feipan"]}, {"register_row": "DV-8", "position": "variant", "asserting_schools": ["feipan"]}, {"register_row": "DV-9", "position": "default", "asserting_schools": ["zhuanpan"]}, {"register_row": "MV-1", "position": "default", "asserting_schools": ["meihua"]}, {"register_row": "MV-2", "position": "default", "asserting_schools": ["meihua"]}, {"register_row": "MV-3", "position": "default", "asserting_schools": ["meihua"]}, {"register_row": "MV-4", "position": "default", "asserting_schools": ["meihua", "ziping"]}]
+  CQ4: [{"role": "asserts", "n": 1, "sources": ["《奇門遁甲元靈經》"]}, {"role": "reports_variant", "n": 4, "sources": ["《奇門遁甲統宗》", "《御定奇門寶鑑》（附《詮》《旨歸》）", "《煙波釣叟歌句解》", "《遁甲演義》"]}]
+  CQ5: [{"register_row": "DV-12", "position": "default", "witnesses_role_aware": 3, "witnesses_strict": 2, "status_role_aware": "verified>=3", "status_strict": "corroborated-2"}, {"register_row": "DV-13", "position": "variant", "witnesses_role_aware": 4, "witnesses_strict": 2, "status_role_aware": "verified>=3", "status_strict": "corroborated-2"}, {"register_row": "DV-14", "position": "default", "witnesses_role_aware": 3, "witnesses_strict": 1, "status_role_aware": "verified>=3", "status_strict": "single-source"}, {"register_row": "DV-14", "position": "variant", "witnesses_role_aware": 3, "witnesses_strict": 2, "status_role_aware": "verified>=3", "status_strict": "corroborated-2"}, {"register_row": "DV-16", "position": "default", "witnesses_role_aware": 2, "witnesses_strict": 1, "status_role_aware": "corroborated-2", "status_strict": "single-source"}, {"register_row": "DV-16", "position": "variant", "witnesses_role_aware": 2, "witnesses_strict": 1, "status_role_aware": "corroborated-2", "status_strict": "single-source"}, {"register_row": "DV-2", "position": "default", "witnesses_role_aware": 2, "witnesses_strict": 1, "status_role_aware": "corroborated-2", "status_strict": "single-source"}, {"register_row": "DV-2", "position": "variant", "witnesses_role_aware": 2, "witnesses_strict": 1, "status_role_aware": "corroborated-2", "status_strict": "single-source"}, {"register_row": "DV-5", "position": "default", "witnesses_role_aware": 3, "witnesses_strict": 2, "status_role_aware": "verified>=3", "status_strict": "corroborated-2"}, {"register_row": "DV-5", "position": "variant", "witnesses_role_aware": 2, "witnesses_strict": 1, "status_role_aware": "corroborated-2", "status_strict": "single-source"}, {"register_row": "DV-7", "position": "default", "witnesses_role_aware": 6, "witnesses_strict": 2, "status_role_aware": "verified>=3", "status_strict": "corroborated-2"}]
+  CQ6: [{"symbol_set": "jiuxing", "n_symbols": 9, "members": ["天蓬", "天任", "天衝", "天輔", "天英", "天芮", "天柱", "天心", "天禽"]}]
+  CQ6b: [{"source": "S09", "locus": "juan 2: jiuxing"}, {"source": "S09", "locus": "juan 2: tianpan"}, {"source": "S16", "locus": "juan 2: jiuxing"}, {"source": "S16", "locus": "juan 2: tianpan"}, {"source": "S18", "locus": "juan 2: jiuxing"}, {"source": "S18", "locus": "juan 2: tianpan juguan"}, {"source": "S21", "locus": "juan 3: jiuxing"}, {"source": "S21", "locus": "juan 3: tianpan"}, {"source": "S24", "locus": "juan 2: tianpan"}, {"source": "S24", "locus": "juan 2: tianpan juguan"}, {"source": "S28", "locus": "juan 4: jiuxing"}, {"source": "S28", "locus": "juan 4: tianpan"}, {"source": "S31", "locus": "juan 18: tianpan juguan"}, {"source": "S32", "locus": "juan 2: tianpan"}, {"source": "S36", "locus": "juan 2: jiuxing"}, {"source": "S36", "locus": "juan 2: tianpan juguan"}]
+
+CQ schema check against exported instance: PASS
+
+Files written: graph_export.json, summary.json, cypher_load.cyp, cq_queries.cyp
